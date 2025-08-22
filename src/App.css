@@ -1,0 +1,29 @@
+.main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 15px;
+}
+
+.chatbot {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+.avatar, .chat {
+    border: 2px solid;
+    border-color: black;
+    border-radius: 5px;
+    padding: 20px;
+    height: 60vh;
+}
+
+.avatar {
+    width: 70%;
+}
+
+.chat {
+    width: 30%;
+}
+
